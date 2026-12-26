@@ -3,13 +3,13 @@ import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'Junior Front-End Interview',
-  tagline: '2년 차 프론트엔드 개발자 면접에서 받은 질문을 정리했습니다.',
+  title: 'Front-End Interview',
+  tagline: '프론트엔드 개발자 면접 질문을 정리했습니다.',
   favicon: 'img/icon.png',
   future: {
     v4: true,
   },
-  url: 'https://junior-fe-interview.vercel.app',
+  url: 'https://fe-interview-nine.vercel.app',
   baseUrl: '/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -34,7 +34,7 @@ const config: Config = {
   ],
   themeConfig: {
     navbar: {
-      title: 'Junior Front-End Interview',
+      title: 'Front-End Interview',
       logo: {
         alt: 'Logo',
         src: 'img/icon.png',
@@ -47,16 +47,12 @@ const config: Config = {
           title: 'Links',
           items: [
             {
-              label: 'JavaScript',
-              to: '/javascript',
+              label: '신입',
+              to: '/entry',
             },
             {
-              label: 'React',
-              to: '/react',
-            },
-            {
-              label: 'Etc',
-              to: '/category/-etc',
+              label: '주니어',
+              to: '/junior',
             },
           ],
         },
@@ -65,11 +61,15 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/mnxmnz/junior-fe-interview',
+              href: 'https://github.com/mnxmnz/fe-interview',
             },
             {
               label: 'LinkedIn',
               href: 'https://www.linkedin.com/in/dev-mnxmnz',
+            },
+            {
+              label: 'Feedback',
+              href: 'https://forms.gle/rXRV9Yw7ZVUEHk6m6',
             },
           ],
         },
