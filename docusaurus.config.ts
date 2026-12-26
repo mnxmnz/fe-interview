@@ -8,11 +8,16 @@ const config: Config = {
   favicon: 'img/icon.png',
   future: {
     v4: true,
+    faster: false,
   },
   url: 'https://fe-interview-nine.vercel.app',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   i18n: {
     defaultLocale: 'ko',
     locales: ['ko'],
