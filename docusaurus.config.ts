@@ -12,6 +12,7 @@ const config: Config = {
   },
   url: 'https://fe-interview-nine.vercel.app',
   baseUrl: '/',
+  trailingSlash: true,
   onBrokenLinks: 'throw',
   markdown: {
     hooks: {
@@ -39,6 +40,9 @@ const config: Config = {
   ],
   themeConfig: {
     image: 'img/og.jpg',
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
     navbar: {
       title: 'Front-End Interview',
       logo: {
