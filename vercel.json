@@ -2,17 +2,22 @@
   "redirects": [
     {
       "source": "/:section(computer-science|javascript|typescript|react|web){/}?",
-      "destination": "/entry/:section",
+      "destination": "/entry/:section/",
       "permanent": true
     },
     {
       "source": "/etc/:page(fit-interview|tech-interview){/}?",
-      "destination": "/entry/etc/:page",
+      "destination": "/entry/etc/:page/",
       "permanent": true
     },
     {
       "source": "/category/-etc{/}?",
-      "destination": "/entry/etc",
+      "destination": "/entry/",
+      "permanent": true
+    },
+    {
+      "source": "/:level(entry|junior)/etc{/}?",
+      "destination": "/:level/",
       "permanent": true
     }
   ]

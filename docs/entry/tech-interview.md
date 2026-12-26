@@ -1,8 +1,9 @@
 ---
 title: 신입 기술 면접 질문
-sidebar_label: 기술 면접
+sidebar_label: 💻 기술 면접
+slug: /entry/etc/tech-interview
 description: 프로젝트 구조, 문제 해결, 좋은 코드, Git 브랜치 전략 등 신입 프론트엔드 개발자의 기술 면접 질문입니다.
-sidebar_position: 1
+sidebar_position: 6
 ---
 
 # 기술 면접
@@ -43,7 +44,7 @@ sidebar_position: 1
 
 ### 문제 해결
 
-- 트러블 슈팅 경험을 소개해주세요.
+- 트러블슈팅 경험을 소개해주세요.
 - 개발 중 어려움을 겪으면 어떻게 해결하나요?
 
 ### 좋은 코드

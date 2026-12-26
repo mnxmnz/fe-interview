@@ -1,8 +1,9 @@
 ---
 title: 신입 인성 면접 질문
-sidebar_label: 인성 면접
+sidebar_label: 💬 인성 면접
+slug: /entry/etc/fit-interview
 description: 지원 동기, 성장 계획, 성격, 협업 경험 등 신입 프론트엔드 개발자의 인성 면접 질문입니다.
-sidebar_position: 2
+sidebar_position: 7
 ---
 
 # 인성 면접
@@ -11,7 +12,7 @@ sidebar_position: 2
 
 ### 자기소개
 
-- 간단하게 자기소개 해주세요.
+- 간단하게 자기소개해 주세요.
 
 ### 지원 동기
 
