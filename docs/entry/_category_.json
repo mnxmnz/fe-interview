@@ -1,0 +1,10 @@
+{
+  "label": "신입",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "/entry",
+    "title": "신입 면접 질문",
+    "description": "신입 프론트엔드 개발자의 Computer Science, JavaScript, TypeScript, React, Web, 기술 면접, 인성 면접 질문입니다."
+  }
+}
