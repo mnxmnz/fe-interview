@@ -6,7 +6,7 @@ const config = {
   title: 'Front-End Interview',
   tagline: '신입 프론트엔드 개발자 면접에서 받은 질문을 정리했습니다.',
   favicon: 'img/icon.png',
-  url: 'https://fe-interview-mnxmnz.vercel.app',
+  url: 'https://fe-interview-nine.vercel.app',
   baseUrl: '/',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
