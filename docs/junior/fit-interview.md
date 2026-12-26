@@ -1,8 +1,9 @@
 ---
 title: 주니어 인성 면접 질문
-sidebar_label: 인성 면접
+sidebar_label: 💬 인성 면접
+slug: /junior/etc/fit-interview
 description: 퇴사 이유, 지원 동기, 협업 경험 등 주니어 프론트엔드 개발자의 인성 면접 질문입니다.
-sidebar_position: 2
+sidebar_position: 5
 ---
 
 # 인성 면접
@@ -19,7 +20,7 @@ sidebar_position: 2
 ## 지원 동기
 
 - 지원한 회사를 선택한 이유는 무엇인가요?
-- 회사 도메인 중 특히 관심 있는 분야는 어디인가요? 이유는?
+- 회사 도메인 중 특히 관심 있는 분야는 어디인가요? 이유는 무엇인가요?
 - 입사 후 희망하는 업무 영역은 무엇인가요?
 
 ## 기여와 개발 문화

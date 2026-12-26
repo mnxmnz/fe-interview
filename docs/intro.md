@@ -19,10 +19,13 @@ sidebar_position: 1
 - [📘 TypeScript](/entry/typescript)
 - [🔵 React](/entry/react)
 - [🌐 Web](/entry/web)
-- [🧩 Etc](/entry/etc)
+- [💻 기술 면접](/entry/etc/tech-interview)
+- [💬 인성 면접](/entry/etc/fit-interview)
 
 ## 주니어
 
 - [📒 JavaScript](/junior/javascript)
 - [🔵 React](/junior/react)
-- [🧩 Etc](/junior/etc)
+- [🌐 Web](/junior/web)
+- [💻 기술 면접](/junior/etc/tech-interview)
+- [💬 인성 면접](/junior/etc/fit-interview)
