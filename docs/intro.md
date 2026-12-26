@@ -13,4 +13,4 @@ sidebar_position: 1
 - [🔵 React](/react)
 - [🧩 Etc](/category/-etc)
 
-> 신입 프론트엔드 개발자 면접 질문은 [Front-End Interview](https://fe-interview-mnxmnz.vercel.app) 에서 확인하실 수 있습니다.
+> 신입 프론트엔드 개발자 면접 질문은 [Front-End Interview](https://fe-interview-nine.vercel.app) 에서 확인하실 수 있습니다.
