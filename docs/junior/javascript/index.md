@@ -1,3 +1,8 @@
+---
+title: 주니어 JavaScript 면접 질문
+description: 호이스팅, 클로저, 이벤트 루프, 브라우저 렌더링 등 주니어 프론트엔드 개발자의 JavaScript 면접 질문입니다.
+---
+
 # JavaScript
 
 ## 공통 질문

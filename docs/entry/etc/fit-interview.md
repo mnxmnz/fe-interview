@@ -1,4 +1,7 @@
 ---
+title: 신입 인성 면접 질문
+sidebar_label: 인성 면접
+description: 지원 동기, 성장 계획, 성격, 협업 경험 등 신입 프론트엔드 개발자의 인성 면접 질문입니다.
 sidebar_position: 2
 ---
 

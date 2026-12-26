@@ -38,6 +38,7 @@ const config: Config = {
     ],
   ],
   themeConfig: {
+    image: 'img/og.jpg',
     navbar: {
       title: 'Front-End Interview',
       logo: {

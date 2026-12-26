@@ -3,6 +3,8 @@
   "position": 3,
   "link": {
     "type": "generated-index",
-    "slug": "/junior"
+    "slug": "/junior",
+    "title": "주니어 면접 질문",
+    "description": "주니어 프론트엔드 개발자의 JavaScript, React, 기술 면접, 인성 면접 질문입니다."
   }
 }

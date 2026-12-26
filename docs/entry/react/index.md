@@ -1,3 +1,8 @@
+---
+title: 신입 React 면접 질문
+description: 가상 DOM, 고차 컴포넌트, Hook 규칙, Storybook 등 신입 프론트엔드 개발자의 React 면접 질문입니다.
+---
+
 # React
 
 - DOM과 가상 DOM의 차이점을 설명하세요.

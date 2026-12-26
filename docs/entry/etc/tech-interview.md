@@ -1,4 +1,7 @@
 ---
+title: 신입 기술 면접 질문
+sidebar_label: 기술 면접
+description: 프로젝트 구조, 문제 해결, 좋은 코드, Git 브랜치 전략 등 신입 프론트엔드 개발자의 기술 면접 질문입니다.
 sidebar_position: 1
 ---
 

@@ -1,3 +1,8 @@
+---
+title: 신입 JavaScript 면접 질문
+description: 비동기 처리, Promise, async/await, 이벤트 루프 등 신입 프론트엔드 개발자의 JavaScript 면접 질문입니다.
+---
+
 # JavaScript
 
 - 자바스크립트의 비동기 처리 방법을 설명하세요.

@@ -1,4 +1,7 @@
 ---
+title: 주니어 인성 면접 질문
+sidebar_label: 인성 면접
+description: 퇴사 이유, 지원 동기, 협업 경험 등 주니어 프론트엔드 개발자의 인성 면접 질문입니다.
 sidebar_position: 2
 ---
 

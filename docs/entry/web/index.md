@@ -1,3 +1,8 @@
+---
+title: 신입 Web 면접 질문
+description: 브라우저 렌더링, 캐시, 쿠키, CORS, HTTPS, REST API 등 신입 프론트엔드 개발자의 Web 면접 질문입니다.
+---
+
 # Web
 
 - 브라우저 렌더링 원리를 설명하세요.

@@ -1,4 +1,7 @@
 ---
+title: 주니어 기술 면접 질문
+sidebar_label: 기술 면접
+description: 아키텍처 설계, 레거시 개선, 사용자 경험 개선, 문제 대응 등 주니어 프론트엔드 개발자의 기술 면접 질문입니다.
 sidebar_position: 1
 ---
 
