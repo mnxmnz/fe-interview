@@ -41,7 +41,7 @@ description: 브라우저 렌더링, 캐시, 쿠키, CORS, HTTPS, REST API 등 �
 
 ## 모듈 번들러
 
-- 모듈 번들러는 어떤 일을 하나요? ([웹팩은 처음이라](https://mnxmnz.github.io/webpack/what-is-webpack/))
+- 모듈 번들러는 어떤 일을 하나요? ([웹팩은 처음이라](https://mnxmnz.github.io/tooling/what-is-webpack/))
 - 모듈 번들러를 사용하는 이유는 무엇인가요?
 
 ## 토큰 인증

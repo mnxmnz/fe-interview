@@ -36,7 +36,7 @@ description: 성능 최적화, 상태 관리, 툴팁, 무한 스크롤 등 주�
 
 ### 툴팁
 
-- 툴팁 컴포넌트를 어떻게 설계하고 구현했나요? ([Floating UI를 활용한 툴팁 컴포넌트 생성 과정](https://mnxmnz.github.io/react/react-tooltip-component-using-floating-ui/))
+- 툴팁 컴포넌트를 어떻게 설계하고 구현했나요? ([Floating UI를 활용한 툴팁 컴포넌트 생성 과정](https://mnxmnz.github.io/frontend/react-tooltip-component-using-floating-ui/))
 - 툴팁 컴포넌트를 직접 구현하는 방법과 라이브러리를 사용하는 방법 중 무엇을 선택했고 그 근거는 무엇인가요?
 
 ### 무한 스크롤
